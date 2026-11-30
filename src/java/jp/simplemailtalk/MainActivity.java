@@ -283,7 +283,7 @@ public class MainActivity extends Activity {
                     changed = true;
                 }
                 for (Mailer.Incoming in : res.messages) {
-                    if (db.addIncoming(in.uid, cleanBody(in.body), in.ts)) {
+                    if (db.storeIncoming(in.uid, cleanBody(in.body), in.ts)) {
                         changed = true;
                     }
                 }
