@@ -1,0 +1,8 @@
+build/
+*.apk
+*.idsig
+libs/*.jar
+keystore/
+*.keystore
+.keystore-pass
+
